@@ -26,16 +26,16 @@ Main Ragdoll
 ### Chest (UnityEngine.GameObject)
 ### Head (UnityEngine.GameObject)
 
-### LeftArm ([HumanoidAPI.HumanArm](./HumanArm))
+### LeftArm ([HumanoidAPI.HumanData.HumanArm](HumanData.HumanArm))
 HumanArm Object containing the Left Arm
 
-### RightArm ([HumanoidAPI.HumanArm](./HumanArm))
+### RightArm ([HumanoidAPI.HumanData.HumanArm](HumanData.HumanArm))
 HumanArm Object containing the Right Arm
 
-### LeftLeg ([HumanoidAPI.HumanLeg](./HumanLeg))
+### LeftLeg ([HumanoidAPI.HumanData.HumanLeg](HumanData.HumanLeg))
 HumanLeg Object containing the Left Leg
 
-### RightLeg ([HumanoidAPI.HumanLeg](./HumanLeg))
+### RightLeg ([HumanoidAPI.HumanData.HumanLeg](HumanData.HumanLeg))
 HumanLeg Object containing the Right Leg
 
 ## Functions
